@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Power BI auto-recovery files
+*.pbix.bak
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Large data files — download separately if needed
+# Remove the line below if you want to track the CSV in git
+# data/financial_loan.csv
